@@ -91,3 +91,16 @@ Including:
 This project is a simulation for educational and portfolio purposes.  
 It does not represent a real banking system or production environment.
 
+
+---
+
+## SOC Detection & Incident Response
+
+This project includes:
+- MITRE ATT&CK–mapped detections
+- SOC-style alerting logic
+- Incident response playbooks for analyst investigation
+
+The project simulates how SOC analysts detect, triage, and investigate suspicious activity in systems handling sensitive financial and PII data.
+
+

@@ -1,0 +1,6 @@
+2026-01-13 05:45:45,585 | INFO | EVENT=DATA_ACCESS | USER=app_user_01 | DETAILS=Accessed credit application dataset
+2026-01-13 05:45:45,585 | INFO | EVENT=DECISION | USER=app_user_01 | DETAILS=Application rejected due to risk score
+2026-01-13 05:45:45,585 | WARNING | EVENT=SUSPICIOUS_ACTIVITY | USER=unknown_user | DETAILS=Multiple rapid access attempts detected
+2026-01-13 05:47:28,270 | INFO | EVENT=DATA_ACCESS | USER=app_user_01 | DETAILS=Accessed credit application dataset
+2026-01-13 05:47:28,270 | INFO | EVENT=DECISION | USER=app_user_01 | DETAILS=Application rejected due to risk score
+2026-01-13 05:47:28,280 | WARNING | EVENT=SUSPICIOUS_ACTIVITY | USER=unknown_user | DETAILS=Multiple rapid access attempts detected
